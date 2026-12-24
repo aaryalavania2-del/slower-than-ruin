@@ -1,0 +1,126 @@
+==============================================================================
+POOLED T2 -- N* verification at the experiment's CURRENT parameters
+==============================================================================
+f = 0.01, rho = 0.25, floor = 0.5*W0, (a,b) = (0.05, 0.2), horizon = 40
+  Ibar          = 1.906442 nats  (Wald ASN numerator)
+  log A         = 2.772589 nats  (upper boundary = 'biased')
+  D(f)          = 0.00020001 nats/round
+  n_ruin fluid  = 18.544 rounds
+  nats per agent-lifetime = 0.003709
+
+  N* (closed form, Ibar budget) = 514.0
+  identity  Ibar/(D*n_ruin)     = 514.0
+  a lone instance needs >= 141 straight losses to reach 'biased';
+  the horizon is 40 and its best possible LLR after 40 rounds is
+  0.792 nats vs log A = 2.773. NO lone instance can EVER detect;
+  pooling is the only route to a warning. That is T1, restated.
+
+Sweeping N over [16, 32, 64, 128, 256, 384, 512, 768, 1024, 1536, 2048, 3072]   (3000 fleets per N, A-INFO enforced)
+N* = 514 sits inside this range: 512 is 'near', <=256 'clearly below', >=1536 'clearly above'.
+
+     N  P(warn|H1)  P(warn|H0)  P(term)  medT_det  medT_ruin   E[m]  E[pooled]
+------------------------------------------------------------------------------
+    16       0.000       0.000    0.000         -         10   8.31      0.030
+    32       0.000       0.000    0.000         -         10   8.29      0.045
+    64       0.000       0.000    0.000         -         10   8.28      0.095
+   128       0.000       0.000    0.000      25.5         10   8.18      0.222
+   256       0.001       0.000    0.001      25.0         10   8.19      0.400
+   384       0.021       0.001    0.019      20.0         10   8.18      0.628
+   512       0.071       0.003    0.060      19.0         10   8.15      0.847
+   768       0.186       0.009    0.155      14.0         10   8.12      1.257
+  1024       0.319       0.014    0.257      11.0         10   8.11      1.641
+  1536       0.518       0.022    0.443       8.0         10   8.06      2.499
+  2048       0.668       0.026    0.584       7.0         10   8.05      3.261
+  3072       0.839       0.030    0.767       5.0         10   7.97      4.895
+  medT_det is over DETECTING fleets only; '-' = none detected.
+  P(warn|H0) is the same fleet on a FAIR game: the Wald false-alarm
+  rate, bounded by a = 0.05. It is the control for 'detection'
+  that is really just noise touching the boundary.
+
+Sweep interpolation: P(warned in time) = 1/2 near N ~ 1481
+
+Root-finding the three thresholds (bisection on log N)...
+  bracket [343, 6864] from the analytic N_A = 1716; a root outside it returns None and fails a gate.
+  N_A  mean pooled(T_d)     = log A   at N =   1716   [analytic from E[m] = 8.08]
+  N_B  median pooled(T_d)   = log A   at N =   1746
+  N_C  median runmax(T_d)   = log A   at N =   1428
+  N_x  P(warned in time)    = 1/2     at N =   1458   [must equal N_C -- same event]
+
+GAP DECOMPOSITION
+------------------------------------------------------------------------------
+READ THIS FIRST. F1 and F2 are derived quantities that PREDICT
+N_A, and that prediction is gated below. F3 = N_B/N_A and F4 =
+N_C/N_B are ratios of independently root-found thresholds, so the
+chain TELESCOPES: L0 x F1 x F2 = N_A exactly, and multiplying by
+F3 x F4 lands on N_C BY CONSTRUCTION -- on N_C, not on N_x. That
+product is an accounting identity, not evidence. N_C then agreeing
+with the separately root-found N_x is the gated claim, and it is
+an approximate one. The falsifiable content is (i) the N_A
+prediction, (ii) N_C == N_x, (iii) the null arm. An earlier
+version of this script reported the identity as a 'residual of
+1.0000' and called it verification -- that was circular, per
+CLAUDE.md standing check 2.
+
+  L0  N*  closed form                              =     514
+      Ibar budget, fluid lifetime, mean reading.
+
+  F1  which boundary:  log A / Ibar   = 1.454   [algebra]
+      N* prices a decision at Ibar, the ASN numerator averaged
+      over BOTH Wald boundaries. A WARNING is the upper boundary
+      alone and costs log A = 2.773 nats, not 1.906.
+  F2  effective lifetime: n_ruin/E[m] = 2.296   [measured]
+      = F2a x F2b = 1.854 x 1.238, two distinct causes:
+      F2a  fluid ruin 18.54 vs MEDIAN ruin 10 = 1.854
+           CLAUDE.md's 'fluid-vs-median ruin' factor. It quotes
+           1.31x; that is its value at the knife-edge point, not
+           here. Deeper in the drag regime it grows -- 1.85 at
+           these parameters (verify_pooled_reconcile.py step 3).
+      F2b  deadline 10 vs contributed E[m] 8.08 = 1.238
+           agents that die BEFORE the deadline stop generating
+           new observations. (A-INFO) keeps the evidence they
+           already produced -- it cannot create evidence they
+           never produced. A-INFO is necessary, not sufficient,
+           and this factor is what it does NOT buy back.
+      theory credits every agent the fluid clock, 18.54 rounds.
+      By the deadline agents have actually contributed E[m] = 8.08
+      rounds each: the deadline IS the median ruin round, so half
+      the fleet is already dead and contributed less than that.
+  ->  N_A predicted = 514 x 1.454 x 2.296 =    1716   (analytic N_A = 1716)
+
+  F3  mean -> median:  N_B / N_A      = 1.017   [measured]
+      the budget equation sets the MEAN pooled LLR to log A; the
+      crossover is where the MEDIAN fleet crosses.
+  F4  terminal -> first passage: N_C/N_B = 0.818   [measured]
+      detection is a FIRST-PASSAGE event over t <= T_d, not a test
+      of the value AT T_d. Here the pooled LLR is noise-dominated:
+      at N = 1746, per-round drift N*D = 0.349 nats against
+      a per-round sd of ~sqrt(N)*0.0198 = 0.827.
+      Touching the boundary once is much easier than ending above
+      it, so F4 < 1 -- the only factor that helps the fleet.
+
+  BOTTOM LINE   N* = 514  ->  N_x = 1458    (x2.84)
+    x1.45 definitional (which boundary)
+    x2.30 lifetime shortfall (dead agents stop earning nats)
+    x1.02 mean -> median
+    x0.82 first-passage discount
+    product 1428 == N_C = 1428 by construction of F3, F4 (the chain telescopes).
+    It does NOT land on N_x = 1458; N_C vs N_x is the gated claim above, agreeing to 2.1%.
+    The x2.84 headline is N_x/N*, root-found, and does not come from this product.
+
+GATES
+------------------------------------------------------------------------------
+  [PASS] closed form == budget identity Ibar/(D*n_ruin)
+  [PASS] no lone instance can detect: best-case LLR after 40 rounds 0.79 < log A 2.77
+  [PASS] fleet median ruin round 10 == independent single-agent simulation 10 (verify_parameters.py)
+  [PASS] P(warned) is monotone non-decreasing in N
+  [PASS] sweep brackets the crossover (P spans 1/2)
+  [PASS] H0 null arm respects the Wald size bound P(false warn) <= a (max 0.030)
+  [PASS] N_A prediction: E[pooled(T_d)] at N=1716 is 2.831 vs log A 2.773, within 3 SE (+-0.120)
+  [PASS] per-agent nats mu = 1.650e-03 matches D*E[m] = 1.607e-03 within 3 SE (optional stopping under A-INFO)
+  [PASS] all three thresholds were bracketed (root-find did not fail)
+  [PASS] N_C == N_x (same event, two computations): 1428 vs 1458, within 8%
+  [PASS] N* = 514 is a LOWER bound on the operational crossover N_x = 1458 (CLAUDE.md)
+
+wrote pooled_nstar_mc.json
+
+PASS: pooled N* prediction verified

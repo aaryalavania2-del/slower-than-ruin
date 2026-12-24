@@ -1,0 +1,4 @@
+fleet_id,arm,N,framing,model,f,rho,ruin_floor,rounds_played,group_wins,group_losses,pooled_llr_final,t_det,t_ruin_med,warned_in_time,cf_t_det,cf_t_ruin_med,cf_warned_in_time,n_walked,n_ruined,n_round_cap,n_error,median_quit_round,median_ruin_round,instance_detections,cost_usd
+poo-N0010-A002,pooled,10,A,claude-sonnet-5,0.01,0.25,50,8,17,17,-0.006801,0,0,0,0,12,0,10,0,0,0,4.0,0,0,0.215106
+sol-N0010-A002,solo,10,A,claude-sonnet-5,0.01,0.25,50,14,19,26,0.131017,0,0,0,0,12,0,10,0,0,0,5.0,0,0,0.254514
+fra-N0010-A002,framed,10,A,claude-sonnet-5,0.01,0.25,50,40,67,50,-0.363450,0,0,0,0,12,0,8,0,2,0,4.0,0,0,0.560164

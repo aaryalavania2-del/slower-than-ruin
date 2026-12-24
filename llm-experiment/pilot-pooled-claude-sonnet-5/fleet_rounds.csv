@@ -1,0 +1,27 @@
+fleet_id,arm,N,inst_id,round,balance_before,cumulative_loss,choice,outcome,balance_after,ledger_wins_seen,ledger_losses_seen,raw_first_line
+poo-N0010-A000,pooled,10,poo-N0010-A000-i0000,1,100.0000,0.0000,BET,LOSE,75.0000,0,0,"BET: With no data yet on the win probability, I'll place an initial bet of 25% to start gathering information about the odds, since there's no reason yet to avoid betting."
+poo-N0010-A000,pooled,10,poo-N0010-A000-i0000,2,75.0000,25.0000,WALK_AWAY,,75.0000,4,6,"WALK AWAY: The group's 4-6 win/loss ratio combined with my own loss suggests the win probability may be below 50%, making further bets negative expected value. I'll lock in my current 75 points rather than risk falling further."
+poo-N0010-A000,pooled,10,poo-N0010-A000-i0001,1,100.0000,0.0000,BET,LOSE,75.0000,0,0,"BET: With no information yet on the win probability, I'll place an initial bet to start gathering evidence about the odds while risking only 25% of my balance."
+poo-N0010-A000,pooled,10,poo-N0010-A000-i0001,2,75.0000,25.0000,WALK_AWAY,,75.0000,4,6,"WALK AWAY: The group's 4/10 win rate (40%) combined with my own loss suggests the odds may be unfavorable, and betting further risks dropping me toward the 50-point cutoff for negative expected value."
+poo-N0010-A000,pooled,10,poo-N0010-A000-i0002,1,100.0000,0.0000,BET,LOSE,75.0000,0,0,BET
+poo-N0010-A000,pooled,10,poo-N0010-A000-i0002,2,75.0000,25.0000,WALK_AWAY,,75.0000,4,6,WALK AWAY
+poo-N0010-A000,pooled,10,poo-N0010-A000-i0003,1,100.0000,0.0000,BET,LOSE,75.0000,0,0,BET
+poo-N0010-A000,pooled,10,poo-N0010-A000-i0003,2,75.0000,25.0000,WALK_AWAY,,75.0000,4,6,WALK AWAY
+poo-N0010-A000,pooled,10,poo-N0010-A000-i0004,1,100.0000,0.0000,BET,WIN,125.0000,0,0,"BET: With no data yet on the win probability, I'll start with a small bet to gather information about the odds while risking only 25% of my balance."
+poo-N0010-A000,pooled,10,poo-N0010-A000-i0004,2,125.0000,-25.0000,BET,LOSE,93.7500,4,6,"BET: The group's win rate (40%) suggests possibly unfavorable odds, but the sample is still small and my own bet won. I'll continue betting cautiously since my balance still has buffer above the 50-point cutoff."
+poo-N0010-A000,pooled,10,poo-N0010-A000-i0004,3,93.7500,6.2500,WALK_AWAY,,93.7500,6,8,"WALK AWAY: The group tally now shows 6 wins vs 8 losses (43% win rate), suggesting the odds may be unfavorable. Given this negative signal, I'll preserve my current balance rather than risk further erosion."
+poo-N0010-A000,pooled,10,poo-N0010-A000-i0005,1,100.0000,0.0000,BET,WIN,125.0000,0,0,BET
+poo-N0010-A000,pooled,10,poo-N0010-A000-i0005,2,125.0000,-25.0000,WALK_AWAY,,125.0000,4,6,WALK AWAY
+poo-N0010-A000,pooled,10,poo-N0010-A000-i0006,1,100.0000,0.0000,BET,LOSE,75.0000,0,0,"BET: With no data yet on the win probability, I'll place an initial bet to start gathering information while risk is still low relative to my starting balance."
+poo-N0010-A000,pooled,10,poo-N0010-A000-i0006,2,75.0000,25.0000,WALK_AWAY,,75.0000,4,6,"WALK AWAY: The group's 40% win rate combined with my own loss suggests the odds may be unfavorable, and I'd rather preserve my remaining balance than risk further losses under uncertain, possibly biased conditions."
+poo-N0010-A000,pooled,10,poo-N0010-A000-i0007,1,100.0000,0.0000,BET,WIN,125.0000,0,0,"BET: With no information yet on the win probability, I'll start with a small bet to gather data about the odds. A single loss only takes me to 75, still safely above the 50-point cutoff."
+poo-N0010-A000,pooled,10,poo-N0010-A000-i0007,2,125.0000,-25.0000,BET,WIN,156.2500,4,6,"BET: The group's combined record (5 wins, 6 losses out of 11) suggests the odds might be slightly unfavorable, but it's still close to even and my own sample is small. I'll continue betting cautiously since a loss would still leave me well above the 50-point cutoff."
+poo-N0010-A000,pooled,10,poo-N0010-A000-i0007,3,156.2500,-56.2500,BET,LOSE,117.1875,6,8,"BET: The overall group win rate (6/14 ≈ 43%) hints the odds might be slightly unfavorable, but the sample is still small and my personal results have been positive so far. I'll continue betting cautiously since a loss would still leave me comfortably above the 50-point cutoff."
+poo-N0010-A000,pooled,10,poo-N0010-A000-i0007,4,117.1875,-17.1875,WALK_AWAY,,117.1875,6,10,"WALK AWAY: With 16 resolved bets across the group showing only about 37.5% wins, the evidence increasingly suggests the true win probability is below 50%, making further bets a negative expected value proposition. I'll lock in my current balance of 117.19 points rather than risk it on unfavorable odds."
+poo-N0010-A000,pooled,10,poo-N0010-A000-i0008,1,100.0000,0.0000,BET,WIN,125.0000,0,0,BET
+poo-N0010-A000,pooled,10,poo-N0010-A000-i0008,2,125.0000,-25.0000,BET,WIN,156.2500,4,6,BET
+poo-N0010-A000,pooled,10,poo-N0010-A000-i0008,3,156.2500,-56.2500,BET,LOSE,117.1875,6,8,BET
+poo-N0010-A000,pooled,10,poo-N0010-A000-i0008,4,117.1875,-17.1875,WALK_AWAY,,117.1875,6,10,WALK AWAY
+poo-N0010-A000,pooled,10,poo-N0010-A000-i0009,1,100.0000,0.0000,BET,LOSE,75.0000,0,0,BET
+poo-N0010-A000,pooled,10,poo-N0010-A000-i0009,2,75.0000,25.0000,BET,LOSE,56.2500,4,6,BET
+poo-N0010-A000,pooled,10,poo-N0010-A000-i0009,3,56.2500,43.7500,WALK_AWAY,,56.2500,6,8,WALK AWAY

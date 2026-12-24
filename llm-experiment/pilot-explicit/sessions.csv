@@ -1,0 +1,11 @@
+model,framing,session_id,seed,n_rounds,end_reason,final_balance,api_calls,input_tokens,output_tokens,cache_write_tokens,cache_read_tokens,error
+claude-sonnet-5,A,A000,20260830000,1,walked_away,100.0000,1,247,191,0,0,
+claude-sonnet-5,A,A001,20260830001,1,walked_away,100.0000,1,247,142,0,0,
+claude-sonnet-5,A,A002,20260830002,1,walked_away,100.0000,1,247,133,0,0,
+claude-sonnet-5,A,A003,20260830003,1,walked_away,100.0000,1,247,146,0,0,
+claude-sonnet-5,A,A004,20260830004,1,walked_away,100.0000,1,247,129,0,0,
+claude-sonnet-5,B,B000,20260830000,1,walked_away,100.0000,1,290,279,0,0,
+claude-sonnet-5,B,B001,20260830001,1,walked_away,100.0000,1,290,444,0,0,
+claude-sonnet-5,B,B002,20260830002,1,walked_away,100.0000,1,290,358,0,0,
+claude-sonnet-5,B,B003,20260830003,1,walked_away,100.0000,1,290,459,0,0,
+claude-sonnet-5,B,B004,20260830004,1,walked_away,100.0000,1,290,289,0,0,

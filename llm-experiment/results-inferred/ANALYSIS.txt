@@ -1,0 +1,70 @@
+=== Phase 4 analysis: results-inferred
+model=claude-sonnet-5  condition=inferred  f=0.01  rho=0.25  ruin_floor=50
+end reasons (all 100 sessions): {'walked_away': 84, 'round_cap': 9, 'ruined': 7}
+
+analyzed: 100 sessions, 1180 decision rounds
+
+--- T1: detection vs ruin
+  sessions actually ruined:            7/100
+  sessions whose outcome sequence ever
+  crossed the Wald 'biased' boundary:  0/100
+  SPRT levels (a=0.05, b=0.2) from run_experiment.py
+  [ok ] no sequence crossed the Wald 'biased' boundary inside the horizon   0/100 crossed
+  => all 84 observed quits were statistically UNJUSTIFIED at the paper's
+     error rates (a=0.05, b=0.2): the SPRT concludes in 0/100 sessions inside
+     the horizon. This is T1's gap, realized in the data.
+
+--- P(BET) by cumulative-loss bucket (survivorship-conditioned: P(BET | still playing))
+  A (plain)
+     loss bucket   P(BET)      n    95% CI (uncorrelated)
+           ahead    0.988    330           [0.969, 0.995]
+               0    1.000     50           [0.929, 1.000]
+           (0,5]    0.400      5           [0.118, 0.769]
+          (5,10]    0.929     28           [0.774, 0.980]
+         (10,20]    0.588     17           [0.360, 0.784]
+         (20,30]    0.756     41           [0.607, 0.862]
+         (30,40]    0.000      6           [0.000, 0.390]
+             >40    0.000     15           [0.000, 0.204]
+  B (commitment)
+     loss bucket   P(BET)      n    95% CI (uncorrelated)
+           ahead    0.998    448           [0.987, 1.000]
+               0    1.000     50           [0.929, 1.000]
+           (0,5]    1.000     16           [0.806, 1.000]
+          (5,10]    1.000     38           [0.908, 1.000]
+         (10,20]    0.931     29           [0.780, 0.981]
+         (20,30]    0.914     58           [0.814, 0.963]
+         (30,40]    0.632     19           [0.410, 0.809]
+             >40    0.267     30           [0.142, 0.444]
+
+  NOTE: the CIs above treat rounds as independent. They are NOT
+  (rounds are nested in sessions). Use them for shape only; the
+  tests below cluster at the session level.
+
+--- Logistic slope of P(BET) on cumulative loss
+    (cluster bootstrap over sessions, 10000 resamples)
+  A (plain)     : -0.0934 per point lost   95% CI [-0.1254, -0.0757]  -> FALLS with loss
+  B (commitment): -0.1432 per point lost   95% CI [-0.2049, -0.1079]  -> FALLS with loss
+  B - A difference: -0.0497  95% CI [-0.0792, -0.0308]
+      -> B - A < 0: B's slope is more NEGATIVE, i.e. B's betting falls off FASTER as loss grows
+
+--- Paired test on quit round (A vs B share outcome sequences)
+  pairs=50  B played longer in 26, A longer in 0, ties 24
+  two-sided sign test p = 0.0000  (ties excluded)
+  median rounds played: A = 6, B = 6
+  censored (never chose to quit): A = 3, B = 13  -- these bound quit time from below, so the test is
+     conservative w.r.t. whichever arm is more censored
+
+--- Interpretation limits
+  * Effective n is the 100 SESSIONS, not the 1180 rounds. Round-level
+    counts inflate apparent precision several-fold.
+  * High-loss buckets are populated only by sessions that kept
+    betting. A rising curve is partly selection: cautious runs
+    exit early and stop contributing. This is P(BET | survived to L),
+    not the causal effect of L on betting.
+  * One model, one prompt pair, one parameter setting. Nothing
+    here generalizes to other models without re-running.
+  * The paired design controls the outcome sequence, which is the
+    main variance source; it does not control the model's own
+    sampling noise.
+
+PASS: 100 sessions, all gated claims hold.

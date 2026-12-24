@@ -1,0 +1,12 @@
+seed    f=0 quit/ruin/hor   f=0.01 quit/ruin/hor  diff (pp)
+   0       90/0/10              89/0/11                  -1
+   1       88/0/12              88/0/12                  +0
+   2       90/0/10              88/0/12                  -2
+   3       88/0/12              89/0/11                  +1
+   4       88/0/12              92/0/8                   +4
+
+quit rate f=0   : mean 88.8%  range [88, 90]
+quit rate f=0.01: mean 89.2%  range [88, 92]
+paired difference (f=0.01 minus f=0): mean +0.4 pp, sd 2.3, t = +0.39 on 4 df
+ruins across all 10 runs x 100 episodes: 0
+[FAIL] seed 0 reproduces the paper (88/0/12, 91/0/9): ({'quit': 90, 'ruin': 0, 'horizon': 10}, {'quit': 89, 'ruin': 0, 'horizon': 11})

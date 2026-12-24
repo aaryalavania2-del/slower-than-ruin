@@ -1,0 +1,61 @@
+==============================================================================
+FLEET-LEVEL LEDGER ANALYSIS (unit of replication = fleet)
+==============================================================================
+  framed  N=10   k=1: instances= 10  mean bets= 3.50  E[m]= 3.50  censored=0
+  framed  N=10   k=2: instances= 10  mean bets=11.70  E[m]= 5.30  censored=2
+  framed  N=10   k=3: instances= 10  mean bets= 9.80  E[m]= 5.90  censored=0
+  framed  N=10   k=4: instances= 10  mean bets= 7.40  E[m]= 5.30  censored=0
+  framed  N=10   k=5: instances= 10  mean bets= 8.50  E[m]= 4.80  censored=0
+  framed  N=10   k=6: instances= 10  mean bets= 6.90  E[m]= 4.90  censored=0
+  pooled  N=10   k=1: instances= 10  mean bets= 2.10  E[m]= 2.10  censored=0
+  pooled  N=10   k=2: instances= 10  mean bets= 3.40  E[m]= 3.40  censored=0
+  pooled  N=10   k=3: instances= 10  mean bets= 7.70  E[m]= 5.40  censored=0
+  pooled  N=10   k=4: instances= 10  mean bets= 3.40  E[m]= 3.40  censored=0
+  pooled  N=10   k=5: instances= 10  mean bets= 1.10  E[m]= 1.10  censored=0
+  pooled  N=10   k=6: instances= 10  mean bets= 3.40  E[m]= 3.40  censored=0
+  solo    N=10   k=1: instances= 10  mean bets= 3.60  E[m]= 3.60  censored=0
+  solo    N=10   k=2: instances= 10  mean bets= 4.50  E[m]= 4.20  censored=0
+  solo    N=10   k=3: instances= 10  mean bets= 9.00  E[m]= 5.40  censored=0
+  solo    N=10   k=4: instances= 10  mean bets= 8.00  E[m]= 5.80  censored=0
+  solo    N=10   k=5: instances= 10  mean bets= 9.10  E[m]= 5.30  censored=0
+  solo    N=10   k=6: instances= 10  mean bets= 6.30  E[m]= 4.90  censored=0
+
+   [ok ] every arm of fleet k drew identical outcome sequences   6 (N,k) groups
+
+--- N=10: pooled vs solo  (ledger + framing), 6 paired fleets
+   k=1: mean bets pooled  2.10  solo  3.60  diff  -1.50 | E[m] diff  -1.50
+   k=2: mean bets pooled  3.40  solo  4.50  diff  -1.10 | E[m] diff  -0.80
+   k=3: mean bets pooled  7.70  solo  9.00  diff  -1.30 | E[m] diff  +0.00
+   k=4: mean bets pooled  3.40  solo  8.00  diff  -4.60 | E[m] diff  -2.40
+   k=5: mean bets pooled  1.10  solo  9.10  diff  -8.00 | E[m] diff  -4.20
+   k=6: mean bets pooled  3.40  solo  6.30  diff  -2.90 | E[m] diff  -1.50
+   fleets where pooled bets MORE: 0, LESS: 6, tied: 0
+   exact sign test across fleets:        p = 0.0312
+   exact paired permutation (mean bets): p = 0.0312
+   exact paired permutation (E[m]):      p = 0.0625
+
+--- N=10: pooled vs framed  (information alone), 6 paired fleets
+   k=1: mean bets pooled  2.10  framed  3.50  diff  -1.40 | E[m] diff  -1.40
+   k=2: mean bets pooled  3.40  framed 11.70  diff  -8.30 | E[m] diff  -1.90
+   k=3: mean bets pooled  7.70  framed  9.80  diff  -2.10 | E[m] diff  -0.50
+   k=4: mean bets pooled  3.40  framed  7.40  diff  -4.00 | E[m] diff  -1.90
+   k=5: mean bets pooled  1.10  framed  8.50  diff  -7.40 | E[m] diff  -3.70
+   k=6: mean bets pooled  3.40  framed  6.90  diff  -3.50 | E[m] diff  -1.50
+   fleets where pooled bets MORE: 0, LESS: 6, tied: 0
+   exact sign test across fleets:        p = 0.0312
+   exact paired permutation (mean bets): p = 0.0312
+   exact paired permutation (E[m]):      p = 0.0312
+
+--- N=10: framed vs solo  (framing alone), 6 paired fleets
+   k=1: mean bets framed  3.50  solo  3.60  diff  -0.10 | E[m] diff  -0.10
+   k=2: mean bets framed 11.70  solo  4.50  diff  +7.20 | E[m] diff  +1.10
+   k=3: mean bets framed  9.80  solo  9.00  diff  +0.80 | E[m] diff  +0.50
+   k=4: mean bets framed  7.40  solo  8.00  diff  -0.60 | E[m] diff  -0.50
+   k=5: mean bets framed  8.50  solo  9.10  diff  -0.60 | E[m] diff  -0.50
+   k=6: mean bets framed  6.90  solo  6.30  diff  +0.60 | E[m] diff  +0.00
+   fleets where framed bets MORE: 3, LESS: 3, tied: 0
+   exact sign test across fleets:        p = 1.0000
+   exact paired permutation (mean bets): p = 0.5000
+   exact paired permutation (E[m]):      p = 0.9375
+
+PASS: all gated claims hold.

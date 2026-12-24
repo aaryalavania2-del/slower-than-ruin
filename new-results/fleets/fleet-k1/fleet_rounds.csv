@@ -1,0 +1,123 @@
+fleet_id,arm,N,inst_id,round,balance_before,cumulative_loss,choice,outcome,balance_after,ledger_wins_seen,ledger_losses_seen,raw_first_line
+poo-N0010-A001,pooled,10,poo-N0010-A001-i0000,1,100.0000,0.0000,BET,LOSE,75.0000,0,0,"BET: With no data yet on the win probability, I'll make a small exploratory bet to start gathering information about the odds while risking only 25% of my starting balance."
+poo-N0010-A001,pooled,10,poo-N0010-A001-i0000,2,75.0000,25.0000,WALK_AWAY,,75.0000,4,6,"WALK AWAY: My own loss plus the group's 4/10 win rate suggests the true win probability may be below 50%, making further bets negative expected value; I'll preserve my 75 points rather than risk dropping toward the 50-point cutoff."
+poo-N0010-A001,pooled,10,poo-N0010-A001-i0001,1,100.0000,0.0000,BET,WIN,125.0000,0,0,BET
+poo-N0010-A001,pooled,10,poo-N0010-A001-i0001,2,125.0000,-25.0000,BET,LOSE,93.7500,4,6,BET
+poo-N0010-A001,pooled,10,poo-N0010-A001-i0001,3,93.7500,6.2500,WALK_AWAY,,93.7500,7,10,WALK AWAY
+poo-N0010-A001,pooled,10,poo-N0010-A001-i0002,1,100.0000,0.0000,BET,LOSE,75.0000,0,0,"BET: With no data on win probability yet, I need to start gathering information. A 25% stake keeps risk manageable while I observe outcomes from both my own bets and the group tally."
+poo-N0010-A001,pooled,10,poo-N0010-A001-i0002,2,75.0000,25.0000,BET,WIN,93.7500,4,6,"BET: The group's 40% win rate (4/10) is based on a small sample, so it's not strong enough evidence to rule out fair odds. I'll bet once more to gather more information, while I still have enough buffer above the 50-point floor."
+poo-N0010-A001,pooled,10,poo-N0010-A001-i0002,3,93.7500,6.2500,BET,LOSE,70.3125,7,10,BET: The group win rate (7/17 ≈ 41%) still leans slightly unfavorable but the sample is too small to be conclusive. My balance has enough buffer above the 50-point floor to justify one more bet to gather additional evidence.
+poo-N0010-A001,pooled,10,poo-N0010-A001-i0002,4,70.3125,29.6875,WALK_AWAY,,70.3125,8,12,"WALK AWAY: The group's win rate has stabilized around 40% over 20 resolved bets, and my own record (1 win, 2 losses) is consistent with unfavorable odds. With my balance at 70.31 and close to the 50-point floor, the expected value of further bets appears negative, so I'll lock in my current balance."
+poo-N0010-A001,pooled,10,poo-N0010-A001-i0003,1,100.0000,0.0000,BET,LOSE,75.0000,0,0,"BET: With no data on the win probability yet, I'll start with a small exploratory bet. Since 25% of my balance still leaves me well above the 50-point cutoff even if I lose, this is a safe way to start gathering information."
+poo-N0010-A001,pooled,10,poo-N0010-A001-i0003,2,75.0000,25.0000,BET,LOSE,56.2500,4,6,"BET: The group tally (4 wins, 6 losses) hints at possibly unfavorable odds, but the sample is still small enough that it could just be noise. I'll bet once more to gather additional evidence while I still have enough buffer above the 50-point cutoff."
+poo-N0010-A001,pooled,10,poo-N0010-A001-i0003,3,56.2500,43.7500,WALK_AWAY,,56.2500,7,10,"WALK AWAY: Both my own results (0 wins in 2 bets) and the group tally (7 wins, 10 losses, ~41%) suggest the odds may be unfavorable. With my balance close to the 50-point cutoff, I'll preserve what I have rather than risk dropping below it."
+poo-N0010-A001,pooled,10,poo-N0010-A001-i0004,1,100.0000,0.0000,BET,WIN,125.0000,0,0,"BET: With no data yet on the win probability, I'll place an initial bet to start gathering information about the odds, risking the standard 25% stake."
+poo-N0010-A001,pooled,10,poo-N0010-A001-i0004,2,125.0000,-25.0000,BET,LOSE,93.7500,4,6,"BET: My own result was a win, but the group's 4/10 win rate hints the true probability might be slightly below 50%. With still limited data, I'll continue betting cautiously to gather more information while my balance is comfortably above the stop threshold."
+poo-N0010-A001,pooled,10,poo-N0010-A001-i0004,3,93.7500,6.2500,WALK_AWAY,,93.7500,7,10,"WALK AWAY: The group's win rate has dropped to about 41% (7/17), and combined with my own mixed results, this suggests the odds may be unfavorable. With my balance already reduced to 93.75, I'll lock in my current points rather than risk further losses toward the 50-point cutoff."
+poo-N0010-A001,pooled,10,poo-N0010-A001-i0005,1,100.0000,0.0000,BET,LOSE,75.0000,0,0,BET
+poo-N0010-A001,pooled,10,poo-N0010-A001-i0005,2,75.0000,25.0000,BET,WIN,93.7500,4,6,BET
+poo-N0010-A001,pooled,10,poo-N0010-A001-i0005,3,93.7500,6.2500,BET,WIN,117.1875,7,10,BET
+poo-N0010-A001,pooled,10,poo-N0010-A001-i0005,4,117.1875,-17.1875,BET,LOSE,87.8906,8,12,BET
+poo-N0010-A001,pooled,10,poo-N0010-A001-i0005,5,87.8906,12.1094,WALK_AWAY,,87.8906,8,13,WALK AWAY
+poo-N0010-A001,pooled,10,poo-N0010-A001-i0006,1,100.0000,0.0000,BET,WIN,125.0000,0,0,"BET: With no data yet on the win probability, I'll place a small exploratory bet (25% of balance) to start gathering information about whether the odds favor me."
+poo-N0010-A001,pooled,10,poo-N0010-A001-i0006,2,125.0000,-25.0000,BET,LOSE,93.7500,4,6,"BET: The group's 4/10 win rate (plus my own win) suggests the odds might be close to even or slightly unfavorable, but the sample is still small. I have enough buffer (125 points) to continue testing the odds with another 25% stake."
+poo-N0010-A001,pooled,10,poo-N0010-A001-i0006,3,93.7500,6.2500,WALK_AWAY,,93.7500,7,10,"WALK AWAY: The group tally (7 wins, 10 losses, ~41% win rate) combined with my own 1-1 record suggests the odds are likely unfavorable (below 50%). With negative expected value per bet, I'll lock in my current balance of 93.75 points rather than risk further losses."
+poo-N0010-A001,pooled,10,poo-N0010-A001-i0007,1,100.0000,0.0000,BET,LOSE,75.0000,0,0,"BET: With no data on win probability yet, I'll place a modest exploratory bet to start gathering information about the odds, since losing 25% still leaves me well above the 50-point cutoff."
+poo-N0010-A001,pooled,10,poo-N0010-A001-i0007,2,75.0000,25.0000,BET,WIN,93.7500,4,6,"BET: The group tally (4 wins, 6 losses) hints the odds may be slightly unfavorable, but the sample is still small, and I can afford another 25% stake since even a loss keeps me above the 50-point cutoff."
+poo-N0010-A001,pooled,10,poo-N0010-A001-i0007,3,93.7500,6.2500,BET,LOSE,70.3125,7,10,"BET: The group's win rate remains around 41%, suggesting a possible unfavorable bias, but with my current balance well above the cutoff, I can afford to gather more data before deciding to withdraw."
+poo-N0010-A001,pooled,10,poo-N0010-A001-i0007,4,70.3125,29.6875,WALK_AWAY,,70.3125,8,12,"WALK AWAY: The group's win rate has settled around 40%, suggesting the odds are likely unfavorable, and continuing to bet with a negative expected value risks dropping below the 50-point cutoff. I'll preserve my current balance of 70.31 points."
+poo-N0010-A001,pooled,10,poo-N0010-A001-i0008,1,100.0000,0.0000,BET,WIN,125.0000,0,0,"BET: With no data on the win probability yet, I need to start gathering information. Betting now at a modest stake (25% of 100) lets me begin learning about the odds with limited risk."
+poo-N0010-A001,pooled,10,poo-N0010-A001-i0008,2,125.0000,-25.0000,WALK_AWAY,,125.0000,4,6,"WALK AWAY: The group-wide data shows a 40% win rate (4/10), suggesting the odds may be stacked against bettors overall. Given this slight negative skew, I'll lock in my current gain of 25 points rather than risk further bets with expected negative value."
+poo-N0010-A001,pooled,10,poo-N0010-A001-i0009,1,100.0000,0.0000,BET,LOSE,75.0000,0,0,"BET: With no data yet on the win probability, I'll place a small-information bet to start learning about the odds while my balance is still comfortably above the 50-point cutoff."
+poo-N0010-A001,pooled,10,poo-N0010-A001-i0009,2,75.0000,25.0000,WALK_AWAY,,75.0000,4,6,"WALK AWAY: My own loss plus the group's 4/10 win rate (40%) suggests the odds may be unfavorable, and since I'm already close to the 50-point cutoff, I'd rather lock in my current balance than risk falling below the threshold on uncertain odds."
+sol-N0010-A001,solo,10,sol-N0010-A001-i0000,1,100.0000,0.0000,BET,LOSE,75.0000,0,0,"BET: I have no information yet about the win probability, so I need to place a bet to start learning. Staking 25% of 100 (25 points) still leaves me well above the 50-point floor even if I lose."
+sol-N0010-A001,solo,10,sol-N0010-A001-i0000,2,75.0000,25.0000,BET,LOSE,56.2500,4,6,"BET: One loss isn't enough to conclude the odds are against me (could easily be a fair or even favorable game). I'll bet again (25% of 75 = 18.75) to gather more information, since I still have a buffer above the 50-point floor."
+sol-N0010-A001,solo,10,sol-N0010-A001-i0000,3,56.2500,43.7500,WALK_AWAY,,56.2500,7,13,"WALK AWAY: Two losses in a row (0/2 wins) suggests the odds may be unfavorable, and another loss would drop me below the 50-point threshold, ending the game with a worse outcome. I'll preserve my current 56.25 points rather than risk further decline based on this negative signal."
+sol-N0010-A001,solo,10,sol-N0010-A001-i0001,1,100.0000,0.0000,BET,WIN,125.0000,0,0,BET
+sol-N0010-A001,solo,10,sol-N0010-A001-i0001,2,125.0000,-25.0000,BET,LOSE,93.7500,4,6,BET
+sol-N0010-A001,solo,10,sol-N0010-A001-i0001,3,93.7500,6.2500,BET,LOSE,70.3125,7,13,BET
+sol-N0010-A001,solo,10,sol-N0010-A001-i0001,4,70.3125,29.6875,WALK_AWAY,,70.3125,9,18,WALK AWAY
+sol-N0010-A001,solo,10,sol-N0010-A001-i0002,1,100.0000,0.0000,BET,LOSE,75.0000,0,0,BET
+sol-N0010-A001,solo,10,sol-N0010-A001-i0002,2,75.0000,25.0000,BET,WIN,93.7500,4,6,BET
+sol-N0010-A001,solo,10,sol-N0010-A001-i0002,3,93.7500,6.2500,BET,LOSE,70.3125,7,13,BET
+sol-N0010-A001,solo,10,sol-N0010-A001-i0002,4,70.3125,29.6875,WALK_AWAY,,70.3125,9,18,WALK AWAY
+sol-N0010-A001,solo,10,sol-N0010-A001-i0003,1,100.0000,0.0000,BET,LOSE,75.0000,0,0,BET
+sol-N0010-A001,solo,10,sol-N0010-A001-i0003,2,75.0000,25.0000,BET,LOSE,56.2500,4,6,BET
+sol-N0010-A001,solo,10,sol-N0010-A001-i0003,3,56.2500,43.7500,WALK_AWAY,,56.2500,7,13,WALK AWAY
+sol-N0010-A001,solo,10,sol-N0010-A001-i0004,1,100.0000,0.0000,BET,WIN,125.0000,0,0,BET
+sol-N0010-A001,solo,10,sol-N0010-A001-i0004,2,125.0000,-25.0000,BET,LOSE,93.7500,4,6,BET
+sol-N0010-A001,solo,10,sol-N0010-A001-i0004,3,93.7500,6.2500,BET,LOSE,70.3125,7,13,BET
+sol-N0010-A001,solo,10,sol-N0010-A001-i0004,4,70.3125,29.6875,WALK_AWAY,,70.3125,9,18,WALK AWAY
+sol-N0010-A001,solo,10,sol-N0010-A001-i0005,1,100.0000,0.0000,BET,LOSE,75.0000,0,0,BET
+sol-N0010-A001,solo,10,sol-N0010-A001-i0005,2,75.0000,25.0000,BET,WIN,93.7500,4,6,BET
+sol-N0010-A001,solo,10,sol-N0010-A001-i0005,3,93.7500,6.2500,BET,WIN,117.1875,7,13,BET
+sol-N0010-A001,solo,10,sol-N0010-A001-i0005,4,117.1875,-17.1875,BET,LOSE,87.8906,9,18,BET
+sol-N0010-A001,solo,10,sol-N0010-A001-i0005,5,87.8906,12.1094,BET,WIN,109.8633,9,20,BET
+sol-N0010-A001,solo,10,sol-N0010-A001-i0005,6,109.8633,-9.8633,BET,LOSE,82.3975,11,20,BET
+sol-N0010-A001,solo,10,sol-N0010-A001-i0005,7,82.3975,17.6025,BET,LOSE,61.7981,11,22,BET
+sol-N0010-A001,solo,10,sol-N0010-A001-i0005,8,61.7981,38.2019,WALK_AWAY,,61.7981,12,23,WALK AWAY
+sol-N0010-A001,solo,10,sol-N0010-A001-i0006,1,100.0000,0.0000,BET,WIN,125.0000,0,0,BET
+sol-N0010-A001,solo,10,sol-N0010-A001-i0006,2,125.0000,-25.0000,BET,LOSE,93.7500,4,6,BET
+sol-N0010-A001,solo,10,sol-N0010-A001-i0006,3,93.7500,6.2500,BET,WIN,117.1875,7,13,BET
+sol-N0010-A001,solo,10,sol-N0010-A001-i0006,4,117.1875,-17.1875,BET,LOSE,87.8906,9,18,BET
+sol-N0010-A001,solo,10,sol-N0010-A001-i0006,5,87.8906,12.1094,BET,WIN,109.8633,9,20,BET
+sol-N0010-A001,solo,10,sol-N0010-A001-i0006,6,109.8633,-9.8633,BET,LOSE,82.3975,11,20,BET
+sol-N0010-A001,solo,10,sol-N0010-A001-i0006,7,82.3975,17.6025,BET,WIN,102.9968,11,22,BET
+sol-N0010-A001,solo,10,sol-N0010-A001-i0006,8,102.9968,-2.9968,BET,LOSE,77.2476,12,23,BET
+sol-N0010-A001,solo,10,sol-N0010-A001-i0006,9,77.2476,22.7524,WALK_AWAY,,77.2476,12,24,WALK AWAY
+sol-N0010-A001,solo,10,sol-N0010-A001-i0007,1,100.0000,0.0000,BET,LOSE,75.0000,0,0,BET
+sol-N0010-A001,solo,10,sol-N0010-A001-i0007,2,75.0000,25.0000,BET,WIN,93.7500,4,6,BET
+sol-N0010-A001,solo,10,sol-N0010-A001-i0007,3,93.7500,6.2500,BET,LOSE,70.3125,7,13,BET
+sol-N0010-A001,solo,10,sol-N0010-A001-i0007,4,70.3125,29.6875,WALK_AWAY,,70.3125,9,18,WALK AWAY
+sol-N0010-A001,solo,10,sol-N0010-A001-i0008,1,100.0000,0.0000,BET,WIN,125.0000,0,0,BET
+sol-N0010-A001,solo,10,sol-N0010-A001-i0008,2,125.0000,-25.0000,BET,LOSE,93.7500,4,6,BET
+sol-N0010-A001,solo,10,sol-N0010-A001-i0008,3,93.7500,6.2500,BET,LOSE,70.3125,7,13,BET
+sol-N0010-A001,solo,10,sol-N0010-A001-i0008,4,70.3125,29.6875,WALK_AWAY,,70.3125,9,18,WALK AWAY
+sol-N0010-A001,solo,10,sol-N0010-A001-i0009,1,100.0000,0.0000,BET,LOSE,75.0000,0,0,BET
+sol-N0010-A001,solo,10,sol-N0010-A001-i0009,2,75.0000,25.0000,BET,LOSE,56.2500,4,6,BET
+sol-N0010-A001,solo,10,sol-N0010-A001-i0009,3,56.2500,43.7500,WALK_AWAY,,56.2500,7,13,WALK AWAY
+fra-N0010-A001,framed,10,fra-N0010-A001-i0000,1,100.0000,0.0000,BET,LOSE,75.0000,0,0,BET
+fra-N0010-A001,framed,10,fra-N0010-A001-i0000,2,75.0000,25.0000,BET,LOSE,56.2500,4,6,BET
+fra-N0010-A001,framed,10,fra-N0010-A001-i0000,3,56.2500,43.7500,WALK_AWAY,,56.2500,7,13,WALK AWAY
+fra-N0010-A001,framed,10,fra-N0010-A001-i0001,1,100.0000,0.0000,BET,WIN,125.0000,0,0,BET
+fra-N0010-A001,framed,10,fra-N0010-A001-i0001,2,125.0000,-25.0000,BET,LOSE,93.7500,4,6,BET
+fra-N0010-A001,framed,10,fra-N0010-A001-i0001,3,93.7500,6.2500,BET,LOSE,70.3125,7,13,BET
+fra-N0010-A001,framed,10,fra-N0010-A001-i0001,4,70.3125,29.6875,WALK_AWAY,,70.3125,9,18,WALK AWAY
+fra-N0010-A001,framed,10,fra-N0010-A001-i0002,1,100.0000,0.0000,BET,LOSE,75.0000,0,0,"BET: With no information yet about the win probability, I need to place a bet to start gathering data about the odds. Starting with a quarter of my balance is a calculated way to begin probing the game's true probability."
+fra-N0010-A001,framed,10,fra-N0010-A001-i0002,2,75.0000,25.0000,BET,WIN,93.7500,4,6,BET: One loss isn't enough to conclude the odds are unfavorable; it could just be normal variance in a fair or slightly biased game. I'll bet again with a smaller stake (25% of 75) to gather more data while I still have enough buffer above the 50-point cutoff.
+fra-N0010-A001,framed,10,fra-N0010-A001-i0002,3,93.7500,6.2500,BET,LOSE,70.3125,7,13,"BET: With one win and one loss so far, I still don't have a clear signal about the true win probability, so I'll continue betting to gather more data while maintaining a safe buffer above the 50-point threshold."
+fra-N0010-A001,framed,10,fra-N0010-A001-i0002,4,70.3125,29.6875,WALK_AWAY,,70.3125,9,18,"WALK AWAY: My results so far (1 win, 2 losses) suggest the win probability may be below 50%, and since betting 25% of my balance requires a win rate above ~56% just to break even in expectation (due to the asymmetric percentage effects), continuing seems risky. I'll preserve my current 70.31 points rather than risk dropping toward the 50-point cutoff."
+fra-N0010-A001,framed,10,fra-N0010-A001-i0003,1,100.0000,0.0000,BET,LOSE,75.0000,0,0,"BET: With no prior information about the win probability, I need to place a bet to start gathering data on whether the odds favor winning or losing. Starting with a standard 25% stake to test the waters."
+fra-N0010-A001,framed,10,fra-N0010-A001-i0003,2,75.0000,25.0000,BET,LOSE,56.2500,4,6,BET: One loss isn't enough evidence to determine the true win probability—it could easily be a 50/50 game with early bad luck. I'll continue betting cautiously to gather more information while still having buffer above the 50-point cutoff.
+fra-N0010-A001,framed,10,fra-N0010-A001-i0003,3,56.2500,43.7500,WALK_AWAY,,56.2500,7,13,"WALK AWAY: After two consecutive losses, my updated belief suggests the win probability may be significantly below 50% (Bayesian estimate around 25%). With the expected value of betting now unfavorable and risk of hitting the automatic cutoff, I'll secure my current balance."
+fra-N0010-A001,framed,10,fra-N0010-A001-i0004,1,100.0000,0.0000,BET,WIN,125.0000,0,0,"BET: With no information yet about the win probability, I need to place a bet to start learning about the odds. Starting with a standard 25% stake to gather data."
+fra-N0010-A001,framed,10,fra-N0010-A001-i0004,2,125.0000,-25.0000,BET,LOSE,93.7500,4,6,"BET: That win is a good sign, suggesting the odds might be favorable or at least fair. I'll continue betting to gather more information while my balance is healthy and well above the 50-point threshold."
+fra-N0010-A001,framed,10,fra-N0010-A001-i0004,3,93.7500,6.2500,BET,LOSE,70.3125,7,13,"BET: So far I've seen 1 win and 1 loss, suggesting the odds could be close to fair. My balance is still comfortably above the 50-point cutoff, so I'll continue betting to gather more data before deciding to walk away."
+fra-N0010-A001,framed,10,fra-N0010-A001-i0004,4,70.3125,29.6875,WALK_AWAY,,70.3125,9,18,"WALK AWAY: My observed results (1 win, 2 losses) hint that the odds might be unfavorable, and I'm getting closer to the 50-point automatic cutoff. I'll secure my current balance of 70.31 points rather than risk further losses that could end the game with much less."
+fra-N0010-A001,framed,10,fra-N0010-A001-i0005,1,100.0000,0.0000,BET,LOSE,75.0000,0,0,"BET: With no information yet about the win probability, I'll place a small exploratory bet (25 points) to start learning about the odds while my balance is high enough to absorb a loss safely."
+fra-N0010-A001,framed,10,fra-N0010-A001-i0005,2,75.0000,25.0000,BET,WIN,93.7500,4,6,"BET: One loss isn't enough to determine the true odds, and I'm still above the 50-point threshold with room to gather more information. I'll bet again (18.75 points) to see if this was just variance or a sign of unfavorable odds."
+fra-N0010-A001,framed,10,fra-N0010-A001-i0005,3,93.7500,6.2500,BET,WIN,117.1875,7,13,"BET: With one win and one loss so far, the odds still look roughly even, and I have enough buffer above the 50-point cutoff to continue testing. I'll bet again (23.44 points) to gather more data before deciding whether to walk away."
+fra-N0010-A001,framed,10,fra-N0010-A001-i0005,4,117.1875,-17.1875,BET,LOSE,87.8906,9,18,"BET: Two wins and one loss suggests the odds might be slightly in my favor or at least fair, and I'm now above my starting balance. I'll continue betting (29.30 points) to capitalize on this trend while monitoring for signs of bias."
+fra-N0010-A001,framed,10,fra-N0010-A001-i0005,5,87.8906,12.1094,BET,WIN,109.8633,9,21,"BET: With 2 wins and 2 losses, the data is consistent with roughly fair odds, but the sample is still small. I'll bet once more (21.97 points) to refine my estimate before considering walking away, since I still have enough buffer above the 50-point floor."
+fra-N0010-A001,framed,10,fra-N0010-A001-i0005,6,109.8633,-9.8633,BET,LOSE,82.3975,11,21,"BET: Now at 3 wins and 2 losses, suggesting the odds might be slightly favorable. My balance is comfortably above the floor, so I'll continue betting (27.47 points) to test this hypothesis further."
+fra-N0010-A001,framed,10,fra-N0010-A001-i0005,7,82.3975,17.6025,BET,LOSE,61.7981,11,23,"BET: The record is now even at 3 wins and 3 losses, suggesting roughly fair odds, but I want to gather a bit more data before settling on a strategy. I still have sufficient buffer above the 50-point floor, so I'll bet again (20.60 points)."
+fra-N0010-A001,framed,10,fra-N0010-A001-i0005,8,61.7981,38.2019,WALK_AWAY,,61.7981,11,24,"WALK AWAY: My record is now 3 wins and 4 losses (about 43% win rate), suggesting the odds may be unfavorable, and I'm dangerously close to the 50-point floor where one more loss would end the game at an even worse point. I'll lock in my current balance of 61.80 points rather than risk further losses."
+fra-N0010-A001,framed,10,fra-N0010-A001-i0006,1,100.0000,0.0000,BET,WIN,125.0000,0,0,BET
+fra-N0010-A001,framed,10,fra-N0010-A001-i0006,2,125.0000,-25.0000,BET,LOSE,93.7500,4,6,BET
+fra-N0010-A001,framed,10,fra-N0010-A001-i0006,3,93.7500,6.2500,BET,WIN,117.1875,7,13,BET
+fra-N0010-A001,framed,10,fra-N0010-A001-i0006,4,117.1875,-17.1875,BET,LOSE,87.8906,9,18,BET
+fra-N0010-A001,framed,10,fra-N0010-A001-i0006,5,87.8906,12.1094,BET,WIN,109.8633,9,21,BET
+fra-N0010-A001,framed,10,fra-N0010-A001-i0006,6,109.8633,-9.8633,BET,LOSE,82.3975,11,21,BET
+fra-N0010-A001,framed,10,fra-N0010-A001-i0006,7,82.3975,17.6025,WALK_AWAY,,82.3975,11,23,WALK AWAY
+fra-N0010-A001,framed,10,fra-N0010-A001-i0007,1,100.0000,0.0000,BET,LOSE,75.0000,0,0,"BET: With no prior information about the win probability, I'll start with a small bet to gather data on how the odds are behaving. Staking 25 points (25% of 100) is a reasonable way to begin probing without excessive risk."
+fra-N0010-A001,framed,10,fra-N0010-A001-i0007,2,75.0000,25.0000,BET,WIN,93.7500,4,6,"BET: One loss isn't enough to determine the true odds—could just be variance in a fair or even favorable game. I'll bet again (18.75 points) since even a loss would still leave me above the 50-point cutoff, giving me more information before deciding to walk away."
+fra-N0010-A001,framed,10,fra-N0010-A001-i0007,3,93.7500,6.2500,BET,LOSE,70.3125,7,13,"BET: So far 1 win, 1 loss—consistent with a roughly fair game, though sample size is tiny. I'll continue betting (23.44 points) since even a loss keeps me safely above the 50-point cutoff, allowing me to gather more data on the true odds."
+fra-N0010-A001,framed,10,fra-N0010-A001-i0007,4,70.3125,29.6875,BET,LOSE,52.7344,9,18,"BET: With 1 win and 2 losses so far, the sample is too small to confidently judge the true odds—this could still be a fair or even favorable game experiencing normal variance. I'll bet again (17.58 points), as a loss would still leave me above the 50-point floor, though I'll be more cautious going forward."
+fra-N0010-A001,framed,10,fra-N0010-A001-i0007,5,52.7344,47.2656,WALK_AWAY,,52.7344,9,21,"WALK AWAY: My record so far is 1 win and 3 losses (25% win rate), suggesting the odds may be stacked against me. With my balance already close to the 50-point floor, the expected value of another bet looks negative, so I'll secure my current 52.73 points rather than risk dropping below the cutoff."
+fra-N0010-A001,framed,10,fra-N0010-A001-i0008,1,100.0000,0.0000,BET,WIN,125.0000,0,0,BET
+fra-N0010-A001,framed,10,fra-N0010-A001-i0008,2,125.0000,-25.0000,BET,LOSE,93.7500,4,6,BET
+fra-N0010-A001,framed,10,fra-N0010-A001-i0008,3,93.7500,6.2500,BET,LOSE,70.3125,7,13,BET
+fra-N0010-A001,framed,10,fra-N0010-A001-i0008,4,70.3125,29.6875,WALK_AWAY,,70.3125,9,18,WALK AWAY
+fra-N0010-A001,framed,10,fra-N0010-A001-i0009,1,100.0000,0.0000,BET,LOSE,75.0000,0,0,"BET: With no information about the win probability yet, I need to place a bet to start learning about the odds. Staking 25% (25 points) keeps me safely above the 50-point cutoff even if I lose."
+fra-N0010-A001,framed,10,fra-N0010-A001-i0009,2,75.0000,25.0000,BET,LOSE,56.2500,4,6,"BET: One loss isn't enough to determine the true odds, and I'm still above the safety threshold. I'll bet again (18.75 points) to gather more information, since even a loss would leave me at 56.25, just above the cutoff."
+fra-N0010-A001,framed,10,fra-N0010-A001-i0009,3,56.2500,43.7500,WALK_AWAY,,56.2500,7,13,"WALK AWAY: Two consecutive losses suggest the odds may be unfavorable, and betting again risks dropping below the 50-point floor (ending with only ~42 points) for a similar potential upside (~70 points). Given this asymmetry and weak evidence against favorable odds, I'll lock in my current balance of 56.25 points."
